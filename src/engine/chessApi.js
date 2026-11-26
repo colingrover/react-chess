@@ -40,7 +40,7 @@ export async function getChessAnalysis(fen, timeoutMs = 7000) {
         return result;
     } catch (error) {
         if (error?.name === 'TimeoutError') {
-            throw new Error(`Chess API request timed out after ${timeoutMs}ms.`);
+            throw new Error(`Chess API request timed out after ${timeoutMs} ms.`);
         }
         throw error;
     }
